@@ -47,5 +47,16 @@
 
 *[Figure 7](https://arxiv.org/html/2612.27918v1#S4.F7) · In the second row, the highway and lighthouse shots share a camera tilt. The red bars show the predicted intervals and the blue bars show the ground truth.*
 
+## 🔗 Models in Figure 7
+
+We used these models to generate the query videos in our experiments.
+
+| Row | Repository | Camera motion |
+| :---: | --- | --- |
+| 1 | [CameraCtrl](https://github.com/hehao13/CameraCtrl) | Zoom in |
+| 2 | [MotionCtrl](https://github.com/TencentARC/MotionCtrl) | Tilt |
+| 3 | [DualCamCtrl](https://github.com/EnVision-Research/DualCamCtrl) | Pan left + crane |
+| 4 | [ReCamMaster](https://github.com/KlingAIResearch/ReCamMaster) | Bullet time |
+
 [original]: https://arxiv.org/abs/2609.22267
 [cineflow]: https://huggingface.co/datasets/ChengguoZhang/CineFlow
