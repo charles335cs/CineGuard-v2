@@ -14,6 +14,8 @@
 ## 📋 To-Do
 
 - [x] We’ve open-sourced **CineFlow**, the original [CineGuard][original] benchmark, on [🤗&nbsp;Hugging&nbsp;Face][cineflow].
+- [ ] Upload the source code for the **CineGuard++** network.
+- [ ] Upload the **CineGuard++** model files.
 
 ## 🔍 Overview
 
