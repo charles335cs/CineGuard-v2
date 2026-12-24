@@ -47,16 +47,24 @@
 
 *[Figure 7](https://arxiv.org/html/2612.27918v1#S4.F7) · In the second row, the highway and lighthouse shots share a camera tilt. The red bars show the predicted intervals and the blue bars show the ground truth.*
 
-## 🔗 Models in Figure 7
+In our paper, we used the open-source models [CameraCtrl](https://github.com/hehao13/CameraCtrl), [MotionCtrl](https://github.com/TencentARC/MotionCtrl), [DualCamCtrl](https://github.com/EnVision-Research/DualCamCtrl), and [ReCamMaster](https://github.com/KlingAIResearch/ReCamMaster) to generate query videos.
 
-We used these models to generate the query videos in our experiments.
+## 📖 Citation
 
-| Row | Repository | Camera motion |
-| :---: | --- | --- |
-| 1 | [CameraCtrl](https://github.com/hehao13/CameraCtrl) | Zoom in |
-| 2 | [MotionCtrl](https://github.com/TencentARC/MotionCtrl) | Tilt |
-| 3 | [DualCamCtrl](https://github.com/EnVision-Research/DualCamCtrl) | Pan left + crane |
-| 4 | [ReCamMaster](https://github.com/KlingAIResearch/ReCamMaster) | Bullet time |
+If you use **CineGuard++** in your research, please cite [our paper](https://arxiv.org/abs/2612.27918).
+
+```bibtex
+@misc{zhang2026motionstylesimilaritycamera,
+  title         = {Beyond Motion Style Similarity: Camera Motion Plagiarism
+                   Detection and Localization in Generative Videos},
+  author        = {Chengguo Zhang and Ping Ping and Zhiying Zhu and Zhenxing Qian},
+  year          = {2026},
+  eprint        = {2612.27918},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.27918}
+}
+```
 
 [original]: https://arxiv.org/abs/2609.22267
 [cineflow]: https://huggingface.co/datasets/ChengguoZhang/CineFlow
