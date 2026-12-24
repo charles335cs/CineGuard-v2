@@ -29,15 +29,21 @@
 
 *[Figure 2](https://arxiv.org/html/2612.27918v1#S2.F2) · CineGuard++ combines optical flow, vorticity, and divergence to describe each segment. It then matches segments across the two videos to score the pair and locate the shared motion.*
 
+## 🧩 CineFlow++ training pairs
+
+![Four pairs of camera paths showing extensive reuse, partial reuse, different motion styles, and similar styles with distinct trajectories.](assets/figures/fig3-training-pairs.png)
+
+*[Figure 3](https://arxiv.org/html/2612.27918v1#S2.F3) · The red boxes in the second column mark a short section of the path that both cameras follow. In the last column, the cameras share a motion style but follow different paths.*
+
 ## 🎯 Temporal localization
+
+![The localization module scores candidate intervals in each video and pairs the intervals with the strongest motion match.](assets/figures/fig6-temporal-localization.png)
+
+*[Figure 6](https://arxiv.org/html/2612.27918v1#S3.F6) · CineGuard++ compares candidate intervals across both videos. The purple and green bars mark the best match in the query and reference videos, respectively.*
 
 ![Four pairs of reference and generated shots with motion matching maps and timelines comparing predicted and annotated intervals.](assets/figures/fig7-localization.png)
 
 *[Figure 7](https://arxiv.org/html/2612.27918v1#S4.F7) · In the second row, the highway and lighthouse shots share a camera tilt. The red bars show the predicted intervals and the blue bars show the ground truth.*
-
-![Camera motion matches for Seedance 2.5, Veo 3.1, and Runway 4.5, with confidence heatmaps for each video.](assets/figures/fig10-commercial-models.png)
-
-*[Figure 10](https://arxiv.org/html/2612.27918v1#S4.F10) · In the middle row, the camera tracks a soldier in the reference video and a cat in the generated video. Brighter regions in the heatmaps indicate higher confidence in the match.*
 
 [original]: https://arxiv.org/abs/2609.22267
 [cineflow]: https://huggingface.co/datasets/ChengguoZhang/CineFlow
